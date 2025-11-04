@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        //////////// to remove the whitespace
+        function remove(str){
+            let result = "";
+            for(let i = 0; i < str.length; i++){
+                if(str[i] != " "){
+                    result += str[i];
+                }
+            }
+            console.log(result);
+        }
+        let str = "          Gadag";
+        remove(str);
+
+        ////////////// using trim method
+        function whitespace(str1){
+            let result = "";
+            result = str1.trim();
+            console.log(result);
+        }
+        let str1 = " Gadag is in karnataka";
+        whitespace(str1)
+    </script>
+</body>
+</html>

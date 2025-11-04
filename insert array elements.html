@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        /*
+        5.) Create a function that takes two arrays and insert the second array in the middle of the
+            first array.
+            Examples
+            tuckIn([1, 10], [2, 3, 4, 5, 6, 7, 8, 9]) ➞ [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+            tuckIn([15,150], [45, 75, 35]) ➞ [15, 45, 75, 35, 150]
+            */
+            function sortArray(arr1,arr2){
+                let mid = arr1.length/2;
+                for(let i = 0; i< arr2.length; i++){
+                    arr1.splice(mid, 0 , arr2[i])
+                    mid++
+                }
+                console.log(arr1);
+
+            }
+            let arr1 = [4,5,2,5,8,9,7];
+            let arr2 = [6,7,2,8,2,9,0,3];
+            sortArray(arr1,arr2)
+    </script>
+</body>
+</html>
